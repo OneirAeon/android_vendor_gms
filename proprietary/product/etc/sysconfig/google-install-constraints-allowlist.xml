@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <install-constraints-allowed package="com.android.apex.cts.shim" />
+    <install-constraints-allowed package="com.google.android.adbd" />
+    <install-constraints-allowed package="com.google.android.adservices" />
+    <install-constraints-allowed package="com.google.android.appsearch" />
+    <install-constraints-allowed package="com.google.android.art" />
+    <install-constraints-allowed package="com.google.android.captiveportallogin" />
+    <install-constraints-allowed package="com.google.android.cellbroadcast" />
+    <install-constraints-allowed package="com.google.android.conscrypt" />
+    <install-constraints-allowed package="com.google.android.documentsui" />
+    <install-constraints-allowed package="com.google.android.extservices" />
+    <install-constraints-allowed package="com.google.android.ipsec" />
+    <install-constraints-allowed package="com.google.android.media" />
+    <install-constraints-allowed package="com.google.android.mediaprovider" />
+    <install-constraints-allowed package="com.google.android.media.swcodec" />
+    <install-constraints-allowed package="com.google.android.modulemetadata" />
+    <install-constraints-allowed package="com.google.android.networkstack" />
+    <install-constraints-allowed package="com.google.android.neuralnetworks" />
+    <install-constraints-allowed package="com.google.android.ondevicepersonalization" />
+    <install-constraints-allowed package="com.google.android.os.statsd" />
+    <install-constraints-allowed package="com.google.android.permission" />
+    <install-constraints-allowed package="com.google.android.resolv" />
+    <install-constraints-allowed package="com.google.android.scheduling" />
+    <install-constraints-allowed package="com.google.android.sdkext" />
+    <install-constraints-allowed package="com.google.android.tethering" />
+    <install-constraints-allowed package="com.google.android.tzdata4" />
+    <install-constraints-allowed package="com.google.android.uwb" />
+    <install-constraints-allowed package="com.google.android.wifi" />
+    <install-constraints-allowed package="com.google.mainline.adservices" />
+    <install-constraints-allowed package="com.google.mainline.primary.libs" />
+    <install-constraints-allowed package="com.google.mainline.telemetry" />
+</config>
