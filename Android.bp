@@ -12,7 +12,6 @@ android_app_import {
     apk: "proprietary/product/priv-app/ConfigUpdater/ConfigUpdater.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -27,7 +26,6 @@ android_app_import {
     apk: "proprietary/product/priv-app/GoogleRestore/GoogleRestore.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -42,7 +40,6 @@ android_app_import {
     apk: "proprietary/product/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -57,7 +54,6 @@ android_app_import {
     apk: "proprietary/product/priv-app/Phonesky/Phonesky.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -72,7 +68,6 @@ android_app_import {
     apk: "proprietary/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -91,7 +86,6 @@ android_app_import {
     ],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -110,7 +104,6 @@ android_app_import {
     apk: "proprietary/product/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -124,7 +117,6 @@ android_app_import {
     apk: "proprietary/product/app/GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -143,7 +135,6 @@ android_app_import {
     overrides: ["Dialer"],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -159,7 +150,6 @@ android_app_import {
     overrides: ["QuickSearchBox"],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -182,7 +172,6 @@ android_app_import {
     ],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -197,7 +186,6 @@ android_app_import {
     overrides: ["Contacts"],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -212,7 +200,6 @@ android_app_import {
     overrides: ["LatinIME"],
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
@@ -226,7 +213,6 @@ android_app_import {
     apk: "proprietary/product/app/SpeechServicesByGoogle/SpeechServicesByGoogle.apk",
     preprocessed: true,
     presigned: true,
-    skip_preprocessed_apk_checks: true,
     enforce_uses_libs: false,
     dex_preopt: {
         enabled: false,
